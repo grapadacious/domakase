@@ -5,7 +5,7 @@ module Domakase
 
   class << self
     def register_all!
-      Rails.root.join("app/domains").children.each do |entry|
+      ::Rails.root.join("app/domains").children.each do |entry|
         next unless entry.directory?
 
         register!(entry.split.last)
@@ -13,7 +13,7 @@ module Domakase
     end
 
     def register!(name)
-      path = Rails.root.join("app/domains/#{name}")
+      path = ::Rails.root.join("app/domains/#{name}")
 
       raise InvalidDomainPath, path unless Dir.exist?(path)
 
@@ -36,7 +36,7 @@ module Domakase
     end
 
     def register(path, namespace)
-      Rails.autoloaders.main.push_dir(path, namespace:) if Dir.exist?(path)
+      ::Rails.autoloaders.main.push_dir(path, namespace:) if Dir.exist?(path)
     end
   end
 end

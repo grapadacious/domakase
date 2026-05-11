@@ -7,7 +7,7 @@ require_relative "actions"
 module Domakase
   module Generators
     module Domain
-      class ModelGenerator < Rails::Generators::NamedBase
+      class ModelGenerator < ::Rails::Generators::NamedBase
         include Actions
 
         source_root File.expand_path("templates", __dir__)
@@ -24,7 +24,7 @@ module Domakase
 
         private
 
-        def folder_name
+        def directory_name
           "models"
         end
       end

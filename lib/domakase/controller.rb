@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 module Domakase
-  module DomainController
+  module Controller
     extend ActiveSupport::Concern
 
     included do

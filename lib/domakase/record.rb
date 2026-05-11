@@ -10,7 +10,7 @@ module Domakase
   #
   # If you would like to provide a custom name for your table instead, you can set your own table name
   # in the domain definition like you normally would.
-  module DomainRecord
+  module Record
     extend ActiveSupport::Concern
 
     included do

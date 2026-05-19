@@ -10,11 +10,13 @@ module Domakase
   #
   # If you would like to provide a custom name for your table instead, you can set your own table name
   # in the domain definition like you normally would.
-  module Record
-    extend ::ActiveSupport::Concern
+  class Record < ActiveRecord::Base
+    def self.table_name
+      @table_name || model_name.plural
+    end
 
-    included do
-      self.table_name = model_name.plural
+    def self.table_name=(table_name)
+      @table_name = table_name
     end
   end
 end

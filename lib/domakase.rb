@@ -21,6 +21,7 @@ module Domakase
 
       register("#{path}/controllers", domain_module)
       register("#{path}/controllers/concerns", domain_module)
+      register("#{path}/jobs", domain_module)
       register("#{path}/models", domain_module)
       register("#{path}/models/concerns", domain_module)
     end

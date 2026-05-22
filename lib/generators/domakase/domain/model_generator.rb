@@ -1,7 +1,5 @@
 # frozen_string_literal: true
 
-# frozen_string_literal: true
-
 require_relative "actions"
 
 module Domakase
@@ -19,7 +17,7 @@ module Domakase
         def create_migration_file
           *prefixes, model_name = name.split(":")
 
-          generate(:migration, "create_#{[*prefixes, model_name.pluralize].join("_")}", inline: true)
+          generate(:migration, "create_#{[*prefixes, model_name.pluralize].join('_')}", inline: true)
         end
 
         private
@@ -31,4 +29,3 @@ module Domakase
     end
   end
 end
-

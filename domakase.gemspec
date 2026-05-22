@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 require_relative "lib/domakase/version"
 
 Gem::Specification.new do |gem|
@@ -12,6 +14,8 @@ Gem::Specification.new do |gem|
   gem.name = "domakase"
   gem.version = Domakase::VERSION
   gem.required_ruby_version = ">= 3.3.0"
+
+  gem.add_dependency "rails", "~> 8.0"
 
   gem.metadata = {
     "homepage_uri" => "https://github.com/grapadacious/domakase",

@@ -17,7 +17,7 @@ module Domakase
         end
 
         def class_name
-          "#{file_name.camelize}"
+          file_name.camelize.to_s
         end
 
         def directory_name

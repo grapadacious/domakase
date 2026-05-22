@@ -41,4 +41,3 @@ module Domakase
     end
   end
 end
-
